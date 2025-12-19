@@ -1,0 +1,200 @@
+/* ============ Reset ============ */
+* {
+  margin: 0;
+}
+body {
+  background-color: black;
+  height: 100%;
+  
+}
+
+.light.body {
+  background-color: rgb(255, 253, 253);
+  height: 100%;
+}
+
+/* ============ Header ============ */
+.head {
+  background-color: black;
+  color: white;
+  padding: 10px;
+  text-align: center;
+  font-size: 40px;
+  font-family: "Momo Trust Display", sans-serif;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.light.head{
+  background-color: rgb(7, 7, 7);
+  color: white;
+  padding: 10px;
+  text-align: center;
+  font-size: 40px;
+  font-family: "Momo Trust Display", sans-serif;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+/* ============ Lien de navigation ============ */
+.navigation a {
+  color: white;
+  text-decoration: none;
+  font-family: "Momo Trust Display", sans-serif;
+  margin: 15px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.navigation a:hover {
+  color: #b81500;
+}
+/* ============ Front (Video avec titre) ============ */
+.Frontpage {
+  height: 100vh;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  padding: 0;
+  margin: 0;
+  justify-content: center;
+  align-items: center;
+}
+
+.background-video {
+  position: absolute;
+  min-width: 100%;
+  min-height: 100%;
+  object-fit: cover;
+  z-index: 0;
+  filter: blur(5px) brightness(0.8);
+}
+
+.FrontText {
+  font-size: 50px;
+  color: white;
+  display: flex;
+  position: relative;
+  z-index: 1;
+  padding: 200px;
+  text-align: center;
+  font-family: "Momo Trust Display", sans-serif;
+}
+
+.FrontText h1 {
+  font-family: "Momo Trust Display", sans-serif;
+  font-size: 180px;
+  color: white;
+  text-shadow: 5px 5px 5px rgba(0, 0, 0, 0.7); /* ombre noire floue */
+  margin: 0;
+}
+/* ============ Section 1 (Origines avec texte et images) ============ */
+.section1 {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 80px 50px;
+  border-top: 2px solid black;
+  background-color: black;
+}
+
+.text1 {
+  font-size: 30px;
+  color: white;
+  font-family: "Momo Trust Display", sans-serif;
+  text-align: justify;
+}
+
+.text1 h2 {
+  font-size: 130px;
+  color: #c01e02;
+}
+
+.image1 {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  justify-content: center;
+  align-items: flex-end;
+  gap: 20px;
+  padding: 60px;
+}
+
+.image1 img {
+  width: 850px;
+  height: 200px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+/* ============ Section 2 (Impact avec image et texte) ============ */
+.section2 {
+  display: flex;
+  align-items: center;
+  padding: 100px 80px;
+  background-color: black;
+  gap: 40px;
+}
+
+.image2 img {
+  width: 800px;
+  height: 500px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.Text2 {
+  font-size: 30px;
+  color: white;
+  font-family: "Momo Trust Display", sans-serif;
+  text-align: justify;
+}
+
+.Text2 h3 {
+  text-align: right;
+  font-size: 110px;
+  color: #bd0000;
+}
+/* ============ Section 3 (Castlevania avec vidéo et lien) ============ */
+.FrontText a {
+  font-family: "Momo Trust Display", sans-serif;
+  font-size: 180px;
+  color: white;
+  text-shadow: 5px 5px 5px rgba(0, 0, 0, 0.7); /* ombre noire floue */
+  margin: 0;
+  text-decoration: none;
+  margin-left: 90px;
+  margin-top: 280px;
+  padding: 0;
+  padding-top: 0;
+  position: absolute;
+}
+
+.FrontText a:hover {
+  color: #ffc17b;
+  text-shadow: 10px 10px 10px rgba(0, 0, 0, 10);
+}
+
+
+.burger {
+  display: none;
+  background-color: white;
+  height: 100vh;
+  width: 100%;
+  max-width: 500px;
+  position: fixed;
+  top: 0;
+  right: -500px;
+}
+
+.burger {
+  display: block;
+  background-color: white;
+  height: 100vh;
+  width: 100%;
+  max-width: 500px;
+  position: fixed;
+  top: 0;
+  right: 0px;
+}
+
